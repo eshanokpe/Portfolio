@@ -234,14 +234,15 @@
         }
 
         .profile-image {
-            width: 350px;
-            height: 350px;
+            width: 200px;
+            height: 200px;
+            margin-top: 70px;
             border-radius: 50%;
-            background: linear-gradient(45deg, #0a0a0a, #1a1a1a);
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 0 50px rgba(0, 255, 242, 0.3);
-            animation: float 6s ease-in-out infinite;
+            background-color: #222;
+            background-image: url('Photos/werdevs.png');
+            background-size: cover;
+            box-shadow: 0 0 20px 10px #00ffe5;
+            animation: glow 1s infinite alternate;
         }
 
         .profile-image::before {
