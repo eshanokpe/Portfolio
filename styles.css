@@ -225,13 +225,7 @@
         }
 
         /* Profile Image */
-        .profile-container {
-            flex: 1;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            position: relative;
-        }
+        
 
         .profile-image {
             width: 200px;
