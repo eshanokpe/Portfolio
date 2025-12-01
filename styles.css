@@ -40,6 +40,12 @@
             gap: 15px;
         }
 
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+            border-radius: 50%;
+        }
+
         .logo h1 {
             font-size: 24px;
             background: linear-gradient(90deg, #00fff2, #00ffaa);
