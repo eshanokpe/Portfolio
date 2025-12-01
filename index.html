@@ -1,29 +1,30 @@
-<!-- This portfolio template was adapted for Eshanokpe Daniel by WerDeveloper -->
+<!--This code was created by @WerDeveloper.
+Unauthorized copying, distribution, or modification of this code, in whole or in part, is strictly prohibited without prior written permission.
+Please do not remove or alter the credit to the original creator. If you wish to use this code for personal or commercial purposes, kindly contact the creator for permissions.
+Thank you for respecting the work and effort that went into creating this code. -->
+
 <!DOCTYPE html>
 <html lang="en">
-<head> 
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eshanokpe Daniel | Full-Stack Developer</title>
+    <title>WerDevelopers - Portfolio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://fonts.googleapis.com/css2?family=Electrolize&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Header -->
     <header>
         <div class="logo">
-             <img src="Photos/werdevs.png" style="width: 20px;" alt="WeRDevelopers Logo" />
-           
-            <h1>Eshanokpe Daniel</h1>
+            <img src="Photos/werdevs.png" alt="WeRDevelopers Logo" />
+            <h1>WeRDevelopers</h1>
         </div>
         <nav>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#skill">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home"><b>Home</b></a></li>
+                <li><a href="#skill"><b>Skill</b></a></li>
+                <li><a href="#services"><b>Services</b></a></li>
+                <li><a href="#knowme"><b>know me</b></a></li>
             </ul>
             <div class="hamburger">
                 <span></span>
@@ -32,349 +33,125 @@
             </div>
         </nav>
     </header>
-
-    <!-- Home Section -->
     <section id="home" class="home-section">
-        <div class="intro animate-on-scroll">
-            <h2>Hey, I'm <span id="name">Eshanokpe Daniel</span>,<br>
-                <span id="wrd">Full-Stack Developer</span>
+        <div class="profile-image"></div><br><br><br><br><br>
+        <div class="intro">
+            <h2>Hey, I'm <span id="name">"WeRdeveloper"</span>, a developer skilled in<br>
+                <span id="wrd"></span>
             </h2>
-            <p id="home-txt">
-                Full-Stack Developer with 5+ years of experience building scalable web and mobile applications. 
-                Specialized in Laravel PHP framework and Flutter for cross-platform development, with proven 
-                success in FinTech and property investment sectors.
-            </p>
-            
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <span>eshanokpe@gmail.com</span>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-phone"></i>
-                    <span>+234 813 926 7960</span>
-                </div>
-            </div>
-
+                <p id="home-txt">A developer with expertise in Python and web technologies. I create innovative solutions and exceptional user experiences. Skilled in both front-end and back-end development, I'm always ready for new challenges.</p>        
             <div class="buttons">
-                <a href="#contact" class="btn contact-btn">
-                    <i class="fas fa-paper-plane"></i> Contact Me
-                </a>
-                <a href="#projects" class="btn resume-btn">
-                    <i class="fas fa-code"></i> View Projects
-                </a>
+                <a href="#support" class="btn support-btn" onclick="openPopup()"><b>Support Me</b></a>
+                <a href="https://telegram.me/WerDeveloper" class="btn contact-btn"><b>Contact Me</b></a>
             </div>
-        </div>
-
-        <div class="profile-container animate-on-scroll">
-            <div class="profile-image">
-                
+            <div id="popup" class="popup">
+                <div class="popup-content">
+                    <span class="close-btn" onclick="closePopup()">&times;</span><br><br>
+                    <h3>Support me with any amount you choose!<br>Your contribution makes a difference!</h3>
+                    <div class="upi-logos">
+                        <img src="Photos/upi.png" alt="UPI App" class="logo logo">
+                    </div>
+                    <img src="Photos/QR CODE.jpg" alt="QR Code" class="qr-code">
+                    <p style="color: #000; font: inherit; font-weight: bold;">UPI ID: <span id="upi-id">dhirajbanik91@jio</span></p>
+                    <button class="copy-btn" onclick="copyUPI()"><strong>Copy UPI ID</strong></button>
+                </div>
             </div>
+            
         </div>
     </section>
 
-    <!-- Skills Section -->
     <section id="skill">
-        <h2 class="animate-on-scroll">Technical Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-category animate-on-scroll">
-                <h3>Languages</h3>
-                <ul class="skill-list">
-                    <li>PHP</li>
-                    <li>JavaScript</li>
-                    <li>Dart</li>
-                    <li>Python</li>
-                    <li>C/C++</li>
-                    <li>SQL</li>
-                </ul>
+        <hr style="border: 1px solid #ffffff; width: 70%; margin: 20px auto;">
+        <h2>My Skills</h2>
+        <div class="slider">
+            <div class="slides">
+                <img src="icons/fsd-projects.jpg" alt="#">
+                <img src="icons/py-project.jpeg" alt="#">
+                <img src="icons/java-project.png" alt="#">
+                <img src="icons/C++-project.jpg" alt="#">
+                <img src="icons/c-project.jpg" alt="#">
+                <img src="icons/pyev-projects.jpeg" alt="#">
+                <img src="icons/full stack.jpg" alt="#">
             </div>
-
-            <div class="skill-category animate-on-scroll">
-                <h3>Frameworks</h3>
-                <ul class="skill-list">
-                    <li>Laravel</li>
-                    <li>CodeIgniter</li>
-                    <li>Flutter</li>
-                    <li>React.js</li>
-                    <li>Node.js</li>
-                    <li>Express.js</li>
-                </ul>
-            </div>
-
-            <div class="skill-category animate-on-scroll">
-                <h3>Tools & Platforms</h3>
-                <ul class="skill-list">
-                    <li>Git</li>
-                    <li>MySQL</li>
-                    <li>Firebase</li>
-                    <li>Postman</li>
-                    <li>Jira</li>
-                    <li>Arduino IDE</li>
-                </ul>
-            </div>
-
-            <div class="skill-category animate-on-scroll">
-                <h3>Expertise</h3>
-                <ul class="skill-list">
-                    <li>Full-Stack Development</li>
-                    <li>Mobile App Development</li>
-                    <li>IoT & Automation</li>
-                    <li>Payment Gateway Integration</li>
-                    <li>REST API Development</li>
-                    <li>UI/UX Design</li>
-                </ul>
-            </div>
+            <i class="fa-duotone fa-solid fa-angles-left prev btn2"></i>
+            <i class="fa-duotone fa-solid fa-angles-right next btn2"></i>
         </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience">
-        <h2 class="animate-on-scroll">Work Experience</h2>
-        <div class="experience-timeline">
-            <div class="experience-item animate-on-scroll">
-                <h3>Software Application Developer</h3>
-                <div class="company">Infoscert Xpression Streams Ltd</div>
-                <div class="date">2022 – Present</div>
-                <ul>
-                    <li>Developed and deployed robust web applications using full-stack approach</li>
-                    <li>Engineered RESTful APIs for system integration</li>
-                    <li>Built cross-platform mobile apps with Flutter</li>
-                    <li>Collaborated with UI/UX designers on interface design</li>
-                </ul>
+    <section id="services" class="services-section">
+        <hr style="border: 1px solid #ffffff; width: 70%; margin: 20px auto;">
+        <h2><b>My Services</b></h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3><b>UI/UX Design</b></h3><br>
+                <p>We create user-friendly interfaces with a focus on the end-user experience.</p>
             </div>
-
-            <div class="experience-item animate-on-scroll">
-                <h3>Full-Stack Developer (FinTech & Property Investment)</h3>
-                <div class="company">Dohmayn Technology Limited</div>
-                <div class="date">2023 – 2024</div>
-                <ul>
-                    <li>Led development of property investment platform with digital wallet</li>
-                    <li>Engineered secure Laravel back-end API</li>
-                    <li>Built cross-platform mobile app for PlayStore & App Store</li>
-                    <li>Integrated third-party payment platform</li>
-                </ul>
+            <div class="service-card">
+                <h3><b>Web Development</b></h3><br>
+                <p>Our team builds responsive, fast, and secure websites tailored to your needs.</p>
             </div>
-
-            <div class="experience-item animate-on-scroll">
-                <h3>Full Stack Developer</h3>
-                <div class="company">Morgans Consortium</div>
-                <div class="date">2023 – 2025</div>
-                <ul>
-                    <li>Designed and maintained full-stack web applications</li>
-                    <li>Developed responsive front-end interfaces</li>
-                    <li>Implemented RESTful APIs for data exchange</li>
-                    <li>Managed version control and project tracking</li>
-                </ul>
+            <div class="service-card">
+                <h3><b>Mobile App Development</b></h3><br>
+                <p>We develop cross-platform mobile applications that are both functional and aesthetic.</p>
             </div>
-
-            <div class="experience-item animate-on-scroll">
-                <h3>Software Developer and Arduino Programmer</h3>
-                <div class="company">Edmoss Global Limited</div>
-                <div class="date">2018 – 2020</div>
-                <ul>
-                    <li>Developed full-stack applications using modern frameworks</li>
-                    <li>Designed Arduino-based IoT projects</li>
-                    <li>Programmed Arduino boards for automation systems</li>
-                    <li>Integrated sensors and communication modules</li>
-                </ul>
+            <div class="service-card">
+                <h3><b>SEO Optimization</b></h3><br>
+                <p>We optimize your site for search engines to improve visibility and ranking.</p>
             </div>
         </div>
     </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2 class="animate-on-scroll">Featured Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card animate-on-scroll">
-                <div class="project-content">
-                    <h3>Dohmayn Technologies</h3>
-                    <p>Property investment and FinTech platform with digital wallet system. Built with Laravel and Flutter.</p>
-                    <div class="project-links">
-                        <a href="https://dohmayn.com" target="_blank"><i class="fas fa-globe"></i> Live Site</a>
-                        <a href="https://play.google.com/store/apps/details?id=com.dohmayntechnologieslimited.dohmayn" target="_blank"><i class="fab fa-google-play"></i> Play Store</a>
-                        <a href="https://apps.apple.com/ng/app/dohmayn-technologies-limited/id6745321723" target="_blank"><i class="fab fa-app-store"></i> App Store</a>
-                    </div>
-                </div>
+    <section id="knowme" class="knowme-section">
+        <hr style="border: 1px solid #ffffff; width: 70%; margin: 20px auto;">
+        <h2><b>know me</b></h2>
+        <div class="knowme-grid">
+            <div class="know-card">
+                <h3><b>My State and City ?</b></h3><br>
+                <p>I hail from the enchanting state of Tripura in India, with my roots firmly planted in the vibrant city of Agartala. Known for its scenic beauty and rich cultural heritage, Agartala is where I call home.</p>
             </div>
-
-            <div class="project-card animate-on-scroll">
-                <div class="project-content">
-                    <h3>GAPhubPRISM</h3>
-                    <p>Financial management system for tracking personal finances. Features mobile apps for both platforms.</p>
-                    <div class="project-links">
-                        <a href="https://mygaphub.com" target="_blank"><i class="fas fa-globe"></i> Live Site</a>
-                        <a href="https://play.google.com/store/apps/details?id=com.prismcheck.gaphub" target="_blank"><i class="fab fa-google-play"></i> Play Store</a>
-                        <a href="https://apps.apple.com/ng/app/gaphub/id1577758374" target="_blank"><i class="fab fa-app-store"></i> App Store</a>
-                    </div>
-                </div>
+            <div class="know-card">
+                <h3><b>My Education ?</b></h3><br>
+                <p>I pursued my education with a focus on technology and programming, laying a strong foundation for my career. My academic journey has equipped me with essential about in full stack development, driving my passion for coding and innovation.</p>
             </div>
-
-            <div class="project-card animate-on-scroll">
-                <div class="project-content">
-                    <h3>Rabmot Automobile and Licensing</h3>
-                    <p>Automobile Licensing Agency system with payment integration</p>
-                    <div class="project-links">
-                        <a href="https://rabmotlicensing.com" target="_blank"><i class="fas fa-globe"></i> Live Site</a>
-                    </div>
-                </div>
+            <div class="know-card">
+                <h3><b>My Dream ?</b></h3><br>
+                <p>My dream is to revolutionize the tech industry by leveraging artificial intelligence and cutting-edge technologies. I aspire to create impactful solutions that enhance everyday life and contribute to the advancement of digital innovation.</p>
             </div>
-
-            <div class="project-card animate-on-scroll">
-                <div class="project-content">
-                    <h3>Unique Radiance Realtors Group</h3>
-                    <p>Real estate empire with a referral system.</p>
-                    <div class="project-links">
-                        <a href="https://www.uniqueradiancerealtorsgroup.com" target="_blank"><i class="fas fa-globe"></i> Live Site</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card animate-on-scroll">
-                <div class="project-content">
-                    <h3>Daily Devotional App</h3>
-                    <p>Cross-platform devotional application with daily readings and notifications.</p>
-                    <div class="project-links">
-                        <a href="https://play.google.com/store/apps/details?id=com.infoscertdev.u_3Ds" target="_blank"><i class="fab fa-google-play"></i> Play Store</a>
-                    </div>
-                </div>
-            </div>
-
-
+            <div class="know-card">
+                <h3><b>What I'M Doing Now ?</b></h3><br>
+                <p>I’m working as a full stack developer, building cutting-edge web applications and engaging with tech enthusiasts through my Telegram channel. Every day, I dive into coding challenges and explore new technologies, all while sharing valuable insights and updates with my audience.</p>
+            <div>
         </div>
     </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2 class="animate-on-scroll">Get In Touch</h2>
-        <div class="contact-container">
-            <div class="contact-card animate-on-scroll">
-                <h3><i class="fas fa-envelope"></i> Email</h3>
-                <p>eshanokpe@gmail.com</p>
-                <a href="mailto:eshanokpe@gmail.com" class="btn contact-btn" style="margin-top: 15px;">Send Email</a>
-            </div>
-
-            <div class="contact-card animate-on-scroll">
-                <h3><i class="fas fa-phone"></i> Phone</h3>
-                <p>+234 813 926 7960</p>
-                <a href="tel:+2348139267960" class="btn contact-btn" style="margin-top: 15px;">Call Now</a>
-            </div>
-
-            <div class="contact-card animate-on-scroll">
-                <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
-                <p>Lagos, Nigeria</p>
-                <p>Available for remote work worldwide</p>
-            </div>
-        </div>
-
-        <div class="social-links">
-            <a href="https://github.com/eshanokpe" target="_blank" title="GitHub">
-                <i class="fab fa-github"></i>
+    <footer class="footer">
+        <h3><b>
+            © <span id="currentYear"></span> 
+            <a href="https://youtube.com/@WerDevelopers" style="color: red; text-decoration: none;">
+            WeRDevelopers
             </a>
-            <a href="https://linkedin.com/in/daniel-eshanokpe" target="_blank" title="LinkedIn">
-                <i class="fab fa-linkedin"></i>
+        </b></h3>
+        <div class="social-media">
+            <a href="https://youtube.com/@WerDevelopers" target="_blank" class="social-icon">
+                <i class="fa-brands fa-youtube"></i>
             </a>
-            <!-- <a href="https://twitter.com/yourprofile" target="_blank" title="Twitter">
-                <i class="fab fa-twitter"></i>
-            </a> -->
-            <!-- <a href="https://telegram.me/dannicode" target="_blank" title="Telegram">
-                <i class="fab fa-telegram"></i>
-            </a> -->
+            <a href="https://instagram.com/WerDeveloper" target="_blank" class="social-icon">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://telegram.me/WerDevelopers" target="_blank" class="social-icon">
+                <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://github.com/WerDevelopers" target="_blank" class="social-icon">
+                <i class="fa-brands fa-github"></i>
+            </a>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p class="copyright">© 2025 Eshanokpe Ogheneyerovwo Daniel. All rights reserved.</p>
-        <p>Full-Stack Developer | Mobile App Specialist | IoT Engineer</p>
+        
     </footer>
-
-    <script>
-        // Typing Effect
-        document.addEventListener('DOMContentLoaded', function() {
-            const words = ['Full-Stack Developer', 'Mobile App Developer', 'IoT Engineer', 'FinTech Specialist'];
-            let wordIndex = 0;
-            let charIndex = 0;
-            const typingElement = document.getElementById('wrd');
-            let isDeleting = false;
-
-            function type() {
-                const currentWord = words[wordIndex];
-                
-                if (isDeleting) {
-                    typingElement.textContent = currentWord.substring(0, charIndex - 1);
-                    charIndex--;
-                } else {
-                    typingElement.textContent = currentWord.substring(0, charIndex + 1);
-                    charIndex++;
-                }
-
-                if (!isDeleting && charIndex === currentWord.length) {
-                    isDeleting = true;
-                    setTimeout(type, 1500);
-                } else if (isDeleting && charIndex === 0) {
-                    isDeleting = false;
-                    wordIndex = (wordIndex + 1) % words.length;
-                    setTimeout(type, 500);
-                } else {
-                    setTimeout(type, isDeleting ? 50 : 100);
-                }
-            }
-
-            setTimeout(type, 1000);
-
-            // Mobile Navigation
-            const hamburger = document.querySelector('.hamburger');
-            const navLinks = document.querySelector('.nav-links');
-
-            hamburger.addEventListener('click', () => {
-                hamburger.classList.toggle('active');
-                navLinks.classList.toggle('active');
-            });
-
-            // Close menu when clicking on a link
-            document.querySelectorAll('.nav-links a').forEach(link => {
-                link.addEventListener('click', () => {
-                    hamburger.classList.remove('active');
-                    navLinks.classList.remove('active');
-                });
-            });
-
-            // Scroll animations
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                    }
-                });
-            }, observerOptions);
-
-            // Observe all elements with animate-on-scroll class
-            document.querySelectorAll('.animate-on-scroll').forEach(el => {
-                observer.observe(el);
-            });
-
-            // Smooth scrolling for anchor links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    const targetId = this.getAttribute('href');
-                    if (targetId === '#') return;
-                    
-                    const targetElement = document.querySelector(targetId);
-                    if (targetElement) {
-                        window.scrollTo({
-                            top: targetElement.offsetTop - 80,
-                            behavior: 'smooth'
-                        });
-                    }
-                });
-            });
-        });
-    </script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
+
+
+<!--This code was created by WerDeveloper.
+Unauthorized copying, distribution, or modification of this code, in whole or in part, is strictly prohibited without prior written permission.
+Please do not remove or alter the credit to the original creator. If you wish to use this code for personal or commercial purposes, kindly contact the creator for permissions.
+Thank you for respecting the work and effort that went into creating this code.-->
