@@ -243,9 +243,12 @@
             height: 200px;
             margin-top: 70px;
             border-radius: 50%;
-            background-color: #222;
-            background-image: url('Photos/werdevs.png');
-            background-size: cover;
+            background: linear-gradient(135deg, #0f2a28, #111);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             box-shadow: 0 0 20px 10px #00ffe5;
             animation: glow 1s infinite alternate;
         }
@@ -450,8 +453,43 @@
             line-height: 1.6;
         }
 
+        .profile-initials {
+            font-size: 4rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, #00fff2, #00ffaa);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .profile-image img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .tech-tags {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: -10px 0 20px;
+        }
+
+        .tech-tags li {
+            font-size: 0.8rem;
+            color: #00fff2;
+            background: rgba(0, 255, 242, 0.08);
+            border: 1px solid rgba(0, 255, 242, 0.25);
+            border-radius: 20px;
+            padding: 4px 12px;
+        }
+
         .project-links {
             display: flex;
+            flex-wrap: wrap;
             gap: 15px;
         }
 
@@ -471,6 +509,72 @@
         .project-links a:hover {
             background: rgba(0, 255, 170, 0.1);
             border-color: #00ffaa;
+        }
+
+        .projects-subheading {
+            color: #00ffaa;
+            font-size: 1.4rem;
+            margin: 10px 0 25px;
+            padding-left: 12px;
+            border-left: 3px solid #00fff2;
+        }
+
+        .projects-grid + .projects-subheading {
+            margin-top: 60px;
+        }
+
+        .github-cta {
+            text-align: center;
+            margin-top: 50px;
+            color: #b0b0b0;
+        }
+
+        .github-cta a {
+            color: #00fff2;
+            text-decoration: none;
+        }
+
+        .github-cta a:hover {
+            text-decoration: underline;
+        }
+
+        /* Education Section */
+        #education {
+            padding: 100px 5%;
+            text-align: center;
+        }
+
+        #education h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            background: linear-gradient(90deg, #00fff2, #00ffaa);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            text-align: left;
+        }
+
+        .edu-list {
+            list-style: none;
+        }
+
+        .edu-list li {
+            margin-bottom: 18px;
+            color: #e0e0e0;
+            line-height: 1.5;
+        }
+
+        .edu-list span {
+            display: block;
+            color: #8a8a8a;
+            font-size: 0.9rem;
         }
 
         /* Contact Section */

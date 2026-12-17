@@ -1,10 +1,15 @@
-<!-- This portfolio template was adapted for Eshanokpe Daniel by WerDeveloper -->
 <!DOCTYPE html>
 <html lang="en">
 <head> 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eshanokpe Daniel | Full-Stack Developer</title>
+    <meta name="description" content="Eshanokpe Daniel: Full-Stack Developer with 6+ years building Laravel/PHP, React, WordPress and Flutter projects for FinTech, property, education and media. Based in Nigeria, available for remote work.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Eshanokpe Daniel | Full-Stack Developer">
+    <meta property="og:description" content="Full-stack developer (Laravel, React, WordPress, Flutter). Live platforms, WordPress sites and apps on the Play Store and App Store.">
+    <meta property="og:url" content="https://eshanokpe.vercel.app">
+    <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://fonts.googleapis.com/css2?family=Electrolize&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
@@ -13,8 +18,6 @@
     <!-- Header -->
     <header>
         <div class="logo">
-             <img src="Photos/werdevs.png" style="width: 20px;" alt="WeRDevelopers Logo" />
-           
             <h1>Eshanokpe Daniel</h1>
         </div>
         <nav>
@@ -23,6 +26,7 @@
                 <li><a href="#skill">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="hamburger">
@@ -40,9 +44,9 @@
                 <span id="wrd">Full-Stack Developer</span>
             </h2>
             <p id="home-txt">
-                Full-Stack Developer with 5+ years of experience building scalable web and mobile applications. 
-                Specialized in Laravel PHP framework and Flutter for cross-platform development, with proven 
-                success in FinTech and property investment sectors.
+                Full-Stack Developer with 6+ years of building, deploying and maintaining production web and mobile platforms.
+                I work across Laravel/PHP and MySQL back ends, React and Next.js front ends, WordPress sites and Flutter apps,
+                with live products in FinTech, property investment, education and media, including a platform serving 500+ active users.
             </p>
             
             <div class="contact-info">
@@ -60,7 +64,10 @@
                 <a href="#contact" class="btn contact-btn">
                     <i class="fas fa-paper-plane"></i> Contact Me
                 </a>
-                <a href="#projects" class="btn resume-btn">
+                <a href="resume.pdf" class="btn resume-btn" download="Eshanokpe-Daniel-CV.pdf">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+                <a href="#projects" class="btn contact-btn">
                     <i class="fas fa-code"></i> View Projects
                 </a>
             </div>
@@ -68,7 +75,9 @@
 
         <div class="profile-container animate-on-scroll">
             <div class="profile-image">
-                
+                <span class="profile-initials">ED</span>
+                <!-- Add your photo as Photos/profile.jpg and it will show here -->
+                <img src="Photos/profile.jpg" alt="Eshanokpe Daniel" onerror="this.remove()">
             </div>
         </div>
     </section>
@@ -78,51 +87,72 @@
         <h2 class="animate-on-scroll">Technical Skills</h2>
         <div class="skills-grid">
             <div class="skill-category animate-on-scroll">
-                <h3>Languages</h3>
+                <h3>Back End</h3>
                 <ul class="skill-list">
-                    <li>PHP</li>
-                    <li>JavaScript</li>
-                    <li>Dart</li>
-                    <li>Python</li>
-                    <li>C/C++</li>
-                    <li>SQL</li>
+                    <li>PHP (OOP) &amp; Laravel</li>
+                    <li>REST API design (JSON)</li>
+                    <li>Go</li>
+                    <li>Authentication &amp; role-based access</li>
+                    <li>Payment gateway integration</li>
+                    <li>Secure coding &amp; audit logging</li>
                 </ul>
             </div>
 
             <div class="skill-category animate-on-scroll">
-                <h3>Frameworks</h3>
+                <h3>Front End</h3>
                 <ul class="skill-list">
-                    <li>Laravel</li>
-                    <li>CodeIgniter</li>
-                    <li>Flutter</li>
-                    <li>React.js</li>
-                    <li>Node.js</li>
-                    <li>Express.js</li>
-                    <li>WordPress</li>
+                    <li>JavaScript (ES6+) &amp; AJAX</li>
+                    <li>React JS</li>
+                    <li>Next.js</li>
+                    <li>HTML5 &amp; CSS3</li>
+                    <li>Responsive, mobile-first UI</li>
+                    <li>UI/UX design in Figma</li>
                 </ul>
             </div>
 
             <div class="skill-category animate-on-scroll">
-                <h3>Tools & Platforms</h3>
+                <h3>Databases</h3>
                 <ul class="skill-list">
-                    <li>Git</li>
-                    <li>MySQL</li>
+                    <li>MySQL / MariaDB</li>
+                    <li>PostgreSQL</li>
                     <li>Firebase</li>
-                    <li>Postman</li>
-                    <li>Jira</li>
-                    <li>Arduino IDE</li>
+                    <li>Schema design &amp; migrations</li>
+                    <li>Query optimisation &amp; indexing</li>
+                    <li>Row-level security &amp; least-privilege roles</li>
                 </ul>
             </div>
 
             <div class="skill-category animate-on-scroll">
-                <h3>Expertise</h3>
-                <ul class="skill-list"> 
-                    <li>Full-Stack Development</li>
-                    <li>Mobile App Development</li>
-                    <li>IoT & Automation</li>
-                    <li>Payment Gateway Integration</li>
-                    <li>REST API Development</li>
-                    <li>UI/UX Design</li>
+                <h3>WordPress</h3>
+                <ul class="skill-list">
+                    <li>Theme setup &amp; customisation</li>
+                    <li>Elementor</li>
+                    <li>WooCommerce</li>
+                    <li>Slider Revolution</li>
+                    <li>Forms &amp; newsletter integration</li>
+                    <li>Hosting, updates &amp; backups</li>
+                </ul>
+            </div>
+
+            <div class="skill-category animate-on-scroll">
+                <h3>Mobile</h3>
+                <ul class="skill-list">
+                    <li>Flutter &amp; Dart</li>
+                    <li>Android &amp; iOS apps</li>
+                    <li>Play Store &amp; App Store releases</li>
+                    <li>Firebase integration</li>
+                </ul>
+            </div>
+
+            <div class="skill-category animate-on-scroll">
+                <h3>DevOps &amp; Ways of Working</h3>
+                <ul class="skill-list">
+                    <li>Git &amp; GitHub (PRs, code review)</li>
+                    <li>CI pipelines</li>
+                    <li>cPanel &amp; server deployment</li>
+                    <li>Performance tuning</li>
+                    <li>Postman &amp; Jira</li>
+                    <li>Remote Agile/Scrum teams</li>
                 </ul>
             </div>
         </div>
@@ -137,46 +167,54 @@
                 <div class="company">Infoscert Xpression Streams Ltd</div>
                 <div class="date">2022 – Present</div>
                 <ul>
-                    <li>Developed and deployed robust web applications using full-stack approach</li>
-                    <li>Engineered RESTful APIs for system integration</li>
-                    <li>Built cross-platform mobile apps with Flutter</li>
-                    <li>Collaborated with UI/UX designers on interface design</li>
+                    <li>Develop and maintain live PHP and React JS web applications for 8+ clients, from architecture to production</li>
+                    <li>Built, consumed and integrated 15+ RESTful APIs, including third-party services</li>
+                    <li>Deploy, upgrade and back up a suite of live sites on cPanel servers, and fix production issues quickly</li>
+                    <li>Introduced code reviews and testing standards, cutting post-release bugs by an estimated 35%</li>
                 </ul>
             </div>
 
             <div class="experience-item animate-on-scroll">
-                <h3>Full-Stack Developer (FinTech & Property Investment)</h3>
-                <div class="company">Dohmayn Technology Limited</div>
-                <div class="date">2023 – 2024</div>
+                <h3>Backend Developer, Go &amp; PostgreSQL (Contract)</h3>
+                <div class="company">Koloxo West Africa Limited</div>
+                <div class="date">2025 – 2026</div>
                 <ul>
-                    <li>Led development of property investment platform with digital wallet</li>
-                    <li>Engineered secure Laravel back-end API</li>
-                    <li>Built cross-platform mobile app for PlayStore & App Store</li>
-                    <li>Integrated third-party payment platform</li>
+                    <li>Shipped features through small, staged GitHub pull requests, each reviewed and gated by CI</li>
+                    <li>Designed database-enforced business rules, a monthly billing statement and an external API sender with retries and feature flags</li>
+                    <li>Hardened security at the database level with least-privilege roles, row-level security and append-only migrations</li>
+                    <li>Diagnosed and fixed a backup-restore failure; wrote integration, concurrency and upgrade tests</li>
                 </ul>
             </div>
 
             <div class="experience-item animate-on-scroll">
-                <h3>Full Stack Developer</h3>
+                <h3>Full-Stack Developer (Contract)</h3>
+                <div class="company">Dohmayn Technology Limited · Property investment &amp; FinTech</div>
+                <div class="date">2023 – 2026</div>
+                <ul>
+                    <li>Architected and led end-to-end development of a property investment platform: Laravel REST API on MySQL serving web and mobile users</li>
+                    <li>Built member accounts with authentication, role-based access control, encrypted data storage and audit logging</li>
+                    <li>Integrated a third-party payment gateway for deposits, withdrawals and wallet management</li>
+                    <li>Optimised MySQL queries and application performance as the platform grew to 500+ active users</li>
+                </ul>
+            </div>
+
+            <div class="experience-item animate-on-scroll">
+                <h3>Full-Stack Developer</h3>
                 <div class="company">Morgans Consortium</div>
-                <div class="date">2023 – 2025</div>
+                <div class="date">2020 – 2025</div>
                 <ul>
-                    <li>Designed and maintained full-stack web applications</li>
-                    <li>Developed responsive front-end interfaces</li>
-                    <li>Implemented RESTful APIs for data exchange</li>
-                    <li>Managed version control and project tracking</li>
+                    <li>Built PHP REST APIs and back-end logic for JavaScript/React JS front ends</li>
+                    <li>Debugged and optimised 5+ PHP/MySQL applications and their queries, improving stability and page-load times</li>
+                    <li>Managed code with Git branching workflows and code review in a distributed, multi-developer team</li>
                 </ul>
             </div>
 
             <div class="experience-item animate-on-scroll">
-                <h3>Software Developer and Arduino Programmer</h3>
+                <h3>Software Developer</h3>
                 <div class="company">Edmoss Global Limited</div>
                 <div class="date">2018 – 2020</div>
                 <ul>
-                    <li>Developed full-stack applications using modern frameworks</li>
-                    <li>Designed Arduino-based IoT projects</li>
-                    <li>Programmed Arduino boards for automation systems</li>
-                    <li>Integrated sensors and communication modules</li>
+                    <li>Built dynamic business web applications with PHP, MySQL and JavaScript for a range of clients</li>
                 </ul>
             </div>
         </div>
@@ -185,15 +223,51 @@
     <!-- Projects Section -->
     <section id="projects">
         <h2 class="animate-on-scroll">Featured Projects</h2>
+
+        <h3 class="projects-subheading animate-on-scroll">Web Platforms &amp; Apps</h3>
         <div class="projects-grid">
             <div class="project-card animate-on-scroll">
                 <div class="project-content">
-                    <h3>Dohmayn Technologies Limited</h3>
-                    <p>Property investment and FinTech platform with digital wallet system. Built with Laravel and Flutter.</p>
+                    <h3>Dohmayn Technologies</h3>
+                    <p>Property investment and FinTech platform with member accounts, digital wallet, deposits and withdrawals. Used by 500+ active users.</p>
+                    <ul class="tech-tags"><li>Laravel</li><li>MySQL</li><li>Flutter</li><li>Payments</li></ul>
                     <div class="project-links">
-                        <a href="https://dohmayn.com" target="_blank"><i class="fas fa-globe"></i> Live Site</a>
-                        <a href="https://play.google.com/store/apps/details?id=com.dohmayntechnologieslimited.dohmayn" target="_blank"><i class="fab fa-google-play"></i> Play Store</a>
-                        <a href="https://apps.apple.com/ng/app/dohmayn-technologies-limited/id6745321723" target="_blank"><i class="fab fa-app-store"></i> App Store</a>
+                        <a href="https://dohmayn.com" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.dohmayntechnologieslimited.dohmayn" target="_blank" rel="noopener"><i class="fab fa-google-play"></i> Play Store</a>
+                        <a href="https://apps.apple.com/ng/app/dohmayn-technologies-limited/id6745321723" target="_blank" rel="noopener"><i class="fab fa-app-store"></i> App Store</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card animate-on-scroll">
+                <div class="project-content">
+                    <h3>Rabmot Automobile &amp; Licensing</h3>
+                    <p>Full platform with separate client and agent portals, role-based access, automatic pricing, a cart, and card and bank-transfer payments.</p>
+                    <ul class="tech-tags"><li>PHP</li><li>MySQL</li><li>Role-based access</li><li>Payments</li></ul>
+                    <div class="project-links">
+                        <a href="https://rabmotlicensing.com" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card animate-on-scroll">
+                <div class="project-content">
+                    <h3>IGRCFP</h3>
+                    <p>Course management and assessment platform for the Institute of Governance, Risk, Compliance &amp; Financial Crime Prevention.</p>
+                    <ul class="tech-tags"><li>PHP</li><li>MySQL</li><li>Assessments</li></ul>
+                    <div class="project-links">
+                        <a href="https://igrcfp.org" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card animate-on-scroll">
+                <div class="project-content">
+                    <h3>Perazim Impact Consulting</h3>
+                    <p>Green finance and sustainability consultancy site: services, case studies, a programme page, events and insights, and an SME readiness enquiry form.</p>
+                    <ul class="tech-tags"><li>Next.js</li><li>React</li></ul>
+                    <div class="project-links">
+                        <a href="https://perazimimpact.com" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
                     </div>
                 </div>
             </div>
@@ -201,31 +275,12 @@
             <div class="project-card animate-on-scroll">
                 <div class="project-content">
                     <h3>GAPhubPRISM</h3>
-                    <p>Financial management system for tracking personal finances. Features mobile apps for both platforms.</p>
+                    <p>Financial management system for tracking personal finances, with web access and mobile apps for Android and iOS.</p>
+                    <ul class="tech-tags"><li>Web</li><li>Android</li><li>iOS</li></ul>
                     <div class="project-links">
-                        <a href="https://mygaphub.com" target="_blank"><i class="fas fa-globe"></i> Live Site</a>
-                        <a href="https://play.google.com/store/apps/details?id=com.prismcheck.gaphub" target="_blank"><i class="fab fa-google-play"></i> Play Store</a>
-                        <a href="https://apps.apple.com/ng/app/gaphub/id1577758374" target="_blank"><i class="fab fa-app-store"></i> App Store</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card animate-on-scroll">
-                <div class="project-content">
-                    <h3>Rabmot Automobile and Licensing</h3>
-                    <p>Automobile Licensing Agency system with payment integration</p>
-                    <div class="project-links">
-                        <a href="https://rabmotlicensing.com" target="_blank"><i class="fas fa-globe"></i> Live Site</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card animate-on-scroll">
-                <div class="project-content">
-                    <h3>Unique Radiance Realtors Group</h3>
-                    <p>Real estate empire with a referral system.</p>
-                    <div class="project-links">
-                        <a href="https://www.uniqueradiancerealtorsgroup.com" target="_blank"><i class="fas fa-globe"></i> Live Site</a>
+                        <a href="https://mygaphub.com" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.prismcheck.gaphub" target="_blank" rel="noopener"><i class="fab fa-google-play"></i> Play Store</a>
+                        <a href="https://apps.apple.com/ng/app/gaphub/id1577758374" target="_blank" rel="noopener"><i class="fab fa-app-store"></i> App Store</a>
                     </div>
                 </div>
             </div>
@@ -233,14 +288,87 @@
             <div class="project-card animate-on-scroll">
                 <div class="project-content">
                     <h3>Daily Devotional App</h3>
-                    <p>Cross-platform devotional application with daily readings and notifications.</p>
+                    <p>Cross-platform devotional app with daily readings and push notifications.</p>
+                    <ul class="tech-tags"><li>Mobile</li><li>Push Notifications</li></ul>
                     <div class="project-links">
-                        <a href="https://play.google.com/store/apps/details?id=com.infoscertdev.u_3Ds" target="_blank"><i class="fab fa-google-play"></i> Play Store</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.infoscertdev.u_3Ds" target="_blank" rel="noopener"><i class="fab fa-google-play"></i> Play Store</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="projects-subheading animate-on-scroll">WordPress Sites</h3>
+        <div class="projects-grid">
+            <div class="project-card animate-on-scroll">
+                <div class="project-content">
+                    <h3>Lead-Forte Gate College</h3>
+                    <p>School website with an online admission form, paid application-form sales through checkout, academics, boarding, events, gallery and newsletter signup.</p>
+                    <ul class="tech-tags"><li>WordPress</li><li>WooCommerce</li></ul>
+                    <div class="project-links">
+                        <a href="https://lead-fortegatecollege.com" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
                     </div>
                 </div>
             </div>
 
+            <div class="project-card animate-on-scroll">
+                <div class="project-content">
+                    <h3>City Voice News</h3>
+                    <p>Online newspaper with sections for news, politics, business and sport, opinion and sponsored content, and newsletter signup.</p>
+                    <ul class="tech-tags"><li>WordPress</li><li>Elementor</li></ul>
+                    <div class="project-links">
+                        <a href="https://cityvoice.ng" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
+                    </div>
+                </div>
+            </div>
 
+            <div class="project-card animate-on-scroll">
+                <div class="project-content">
+                    <h3>Harley Offshore Services</h3>
+                    <p>Company site for a marine and offshore services firm: services, management team, HSE, track record and project pages, plus quote requests.</p>
+                    <ul class="tech-tags"><li>WordPress</li></ul>
+                    <div class="project-links">
+                        <a href="https://harleyoffshore.com" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card animate-on-scroll">
+                <div class="project-content">
+                    <h3>RemotewebNET Dynamics</h3>
+                    <p>ICT company site with services, contact and free-quote forms, a mentorship event section and testimonials.</p>
+                    <ul class="tech-tags"><li>WordPress</li></ul>
+                    <div class="project-links">
+                        <a href="https://rwndynamics.com" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Live Site</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="github-cta animate-on-scroll">
+            More code on <a href="https://github.com/eshanokpe" target="_blank" rel="noopener"><i class="fab fa-github"></i> github.com/eshanokpe</a>
+        </p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="animate-on-scroll">Education &amp; Certifications</h2>
+        <div class="education-grid">
+            <div class="skill-category animate-on-scroll">
+                <h3>Education</h3>
+                <ul class="edu-list">
+                    <li><strong>BSc Computer Science</strong>, Second Class Upper<span>Federal University Oye Ekiti (FUOYE) · 2021 – 2025</span></li>
+                    <li><strong>HND Computer Science</strong>, Distinction<span>Lagos State Polytechnic · 2017 – 2020</span></li>
+                    <li><strong>OND Computer Science</strong>, Upper Credit<span>Abraham Adesanya Polytechnic</span></li>
+                </ul>
+            </div>
+            <div class="skill-category animate-on-scroll">
+                <h3>Certifications</h3>
+                <ul class="edu-list">
+                    <li><strong>Complete PHP MySQL PDO Course</strong><span>Udemy · Jun 2022</span></li>
+                    <li><strong>Flutter 2.2 &amp; Firebase App Development</strong><span>Udemy · Jun 2022</span></li>
+                    <li><strong>Figma UI/UX Design Course</strong><span>Udemy · Oct 2022</span></li>
+                </ul>
+            </div>
         </div>
     </section>
 
@@ -285,14 +413,14 @@
 
     <!-- Footer -->
     <footer>
-        <p class="copyright">© 2025 Eshanokpe Ogheneyerovwo Daniel. All rights reserved.</p>
-        <p>Full-Stack Developer | Mobile App Specialist | IoT Engineer</p>
+        <p class="copyright">© <span id="currentYear">2026</span> Eshanokpe Ogheneyerovwo Daniel. All rights reserved.</p>
+        <p>Full-Stack Developer | Laravel · React · WordPress · Flutter</p>
     </footer>
 
     <script>
         // Typing Effect
         document.addEventListener('DOMContentLoaded', function() {
-            const words = ['Full-Stack Developer', 'Mobile App Developer', 'IoT Engineer', 'FinTech Specialist'];
+            const words = ['Full-Stack Developer', 'Laravel & PHP Developer', 'React & Next.js Developer', 'WordPress Developer', 'Flutter App Developer'];
             let wordIndex = 0;
             let charIndex = 0;
             const typingElement = document.getElementById('wrd');
@@ -322,6 +450,9 @@
             }
 
             setTimeout(type, 1000);
+
+            // Footer year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
 
             // Mobile Navigation
             const hamburger = document.querySelector('.hamburger');
