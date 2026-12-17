@@ -257,7 +257,7 @@
 
         /* Skills Section */
         #skill {
-            padding: 100px 5%;
+            padding: 70px 5%;
             text-align: center;
         }
 
@@ -271,11 +271,18 @@
             display: inline-block;
         }
 
+        /* Wrapping rows: a short last row is centred */
         .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
             gap: 30px;
-            margin-top: 40px;
+            max-width: 1300px;
+            margin: 40px auto 0;
+        }
+
+        .skills-grid .skill-category {
+            flex: 0 1 280px;
         }
 
         .skill-category {
@@ -318,7 +325,7 @@
 
         /* Experience Section */
         #experience {
-            padding: 100px 5%;
+            padding: 70px 5%;
         }
 
         #experience h2 {
@@ -415,7 +422,7 @@
 
         /* Projects Section */
         #projects {
-            padding: 100px 5%;
+            padding: 70px 5%;
         }
 
         #projects h2 {
@@ -429,11 +436,16 @@
         }
 
         .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
             gap: 30px;
-            max-width: 1200px;
+            max-width: 1140px;
             margin: 0 auto;
+        }
+
+        .projects-grid .project-card {
+            flex: 0 1 360px;
         }
 
         .project-card {
@@ -528,7 +540,8 @@
         .projects-subheading {
             color: #00ffaa;
             font-size: 1.4rem;
-            margin: 10px 0 25px;
+            max-width: 1140px;
+            margin: 10px auto 25px;
             padding-left: 12px;
             border-left: 3px solid #00fff2;
         }
@@ -554,7 +567,7 @@
 
         /* Education Section */
         #education {
-            padding: 100px 5%;
+            padding: 70px 5%;
             text-align: center;
         }
 
@@ -593,7 +606,7 @@
 
         /* Contact Section */
         #contact {
-            padding: 100px 5%;
+            padding: 70px 5%;
             text-align: center;
         }
 
@@ -607,11 +620,16 @@
         }
 
         .contact-container {
-            max-width: 800px;
+            max-width: 1000px;
             margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
             gap: 30px;
+        }
+
+        .contact-container .contact-card {
+            flex: 0 1 300px;
         }
 
         .contact-card {
@@ -783,9 +801,10 @@
             }
            
             
-            .skills-grid,
-            .projects-grid {
-                grid-template-columns: 1fr;
+            .skills-grid .skill-category,
+            .projects-grid .project-card,
+            .contact-container .contact-card {
+                flex-basis: 100%;
             }
             
             .experience-item {
