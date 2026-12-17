@@ -340,8 +340,7 @@
         .experience-timeline::before {
             content: '';
             position: absolute;
-            left: 50%;
-            transform: translateX(-50%);
+            left: 15px;
             width: 2px;
             height: 100%;
             background: linear-gradient(to bottom, transparent, #00fff2, transparent);
@@ -355,6 +354,21 @@
             border: 1px solid rgba(0, 255, 242, 0.2);
             position: relative;
             transition: all 0.3s ease;
+            margin-left: 45px;
+        }
+
+        /* Timeline dot beside each job */
+        .experience-item::before {
+            content: '';
+            position: absolute;
+            left: -39px;
+            top: 34px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #0a0a0a;
+            border: 2px solid #00fff2;
+            box-shadow: 0 0 10px rgba(0, 255, 242, 0.6);
         }
 
         .experience-item:hover {
@@ -739,8 +753,14 @@
                 grid-template-columns: 1fr;
             }
             
-            .experience-timeline::before {
-                left: 30px;
+            .experience-item {
+                margin-left: 35px;
+                padding: 22px;
+            }
+
+            .experience-item::before {
+                left: -29px;
+                top: 26px;
             }
         }
 
@@ -791,7 +811,3 @@
             opacity: 1;
             transform: translateY(0);
         }
-
-/* https://github.com/emmabostian/developer-portfolios?tab=readme-ov-file  */
-
-/* <!-- https://asad-saeed-portfolio.vercel.app  */
